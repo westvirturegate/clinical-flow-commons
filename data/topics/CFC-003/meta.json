@@ -1,0 +1,17 @@
+{
+  "id": "CFC-003",
+  "title": "術後血糖管理",
+  "domain": "病棟実務",
+  "priority": 3,
+  "status": "complete_editorial_draft",
+  "clinical_question": "術後患者の血糖値を、摂取状況、糖尿病治療、感染・ストレス、低血糖リスクと合わせてどう評価し、測定・報告・治療調整へつなげるか。",
+  "owner_fit": "high",
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CFC-004",
+  "title": "転倒後評価",
+  "domain": "救急・病棟実務",
+  "priority": 4,
+  "status": "complete_editorial_draft",
+  "clinical_question": "患者が転倒した後、外傷、頭部損傷、神経症状、骨折、出血、再転倒リスクをどの順番で評価し、誰に報告するか。",
+  "owner_fit": "high",
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "CFC-020",
+  "title": "症例匿名化と教育用再構成",
+  "domain": "品質管理",
+  "priority": 20,
+  "status": "registered",
+  "clinical_question": "実症例を、患者特定を避けながら一般化可能な教育症例へどう再構成するか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

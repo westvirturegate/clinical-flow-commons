@@ -1,0 +1,17 @@
+{
+  "id": "CFC-007",
+  "title": "低ナトリウム血症",
+  "domain": "病棟実務",
+  "priority": 7,
+  "status": "registered",
+  "clinical_question": "Na低値を見たとき、急性・慢性、症状、体液量、薬剤、補正リスクをどう整理するか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

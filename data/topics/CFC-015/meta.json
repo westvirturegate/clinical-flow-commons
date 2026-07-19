@@ -1,0 +1,17 @@
+{
+  "id": "CFC-015",
+  "title": "高齢者の臀部痛・歩行障害",
+  "domain": "整形外科外来",
+  "priority": 15,
+  "status": "registered",
+  "clinical_question": "高齢者の臀部痛と歩行障害で、骨折、脊椎、股関節、神経、内科疾患をどう評価するか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

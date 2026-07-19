@@ -1,0 +1,17 @@
+{
+  "id": "CFC-002",
+  "title": "化学療法後の低マグネシウム血症",
+  "domain": "病棟実務",
+  "priority": 2,
+  "status": "complete_editorial_draft",
+  "clinical_question": "化学療法後にMg低値を認めたとき、患者状態、併存電解質異常、原因、緊急性、報告・再評価をどう組み立てるか。",
+  "owner_fit": "high",
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

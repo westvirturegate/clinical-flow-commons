@@ -1,0 +1,17 @@
+{
+  "id": "CFC-006",
+  "title": "低カリウム血症",
+  "domain": "病棟実務",
+  "priority": 6,
+  "status": "registered",
+  "clinical_question": "K低値を見たとき、症状、心電図、Mg、腎機能、原因薬剤をどう確認するか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clinical Flow Commons</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Clinical Flow Commons</p>
+      <h1>医学知識・医療実務データベース</h1>
+      <p>救急・病棟・整形外科の臨床フローを、対象者別に再利用できる形で管理します。</p>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <label for="search">テーマ検索</label>
+      <input id="search" type="search" placeholder="例：術後、転倒、骨折">
+      <label for="domain">領域</label>
+      <select id="domain"><option value="">すべて</option></select>
+      <div id="topic-list" class="topic-list"></div>
+    </aside>
+
+    <article class="content">
+      <div id="status" class="status">テーマを選択してください。</div>
+      <div id="topic-meta"></div>
+      <div id="topic-content"></div>
+      <section id="topic-tasks" class="tasks"></section>
+    </article>
+  </main>
+
+  <footer>
+    医学監修前の項目は、個別診療や臨床判断に使用しないでください。
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

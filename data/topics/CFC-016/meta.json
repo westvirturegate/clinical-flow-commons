@@ -1,0 +1,17 @@
+{
+  "id": "CFC-016",
+  "title": "末梢神経障害の初期評価",
+  "domain": "病棟・整形外科実務",
+  "priority": 16,
+  "status": "registered",
+  "clinical_question": "新規末梢神経症状を、神経学的分布、圧迫、手術体位、代謝異常、腫瘍再発の観点からどう評価するか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

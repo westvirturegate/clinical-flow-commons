@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/topic-meta.schema.json",
+  "title": "Clinical Flow Commons topic metadata",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "domain",
+    "priority",
+    "status",
+    "clinical_question",
+    "review",
+    "updated_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^CFC-[0-9]{3}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "registered",
+        "editorial_draft",
+        "medical_review",
+        "approved",
+        "published",
+        "complete_editorial_draft"
+      ]
+    },
+    "clinical_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "owner_fit": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        null
+      ]
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "medical_required",
+        "publication_allowed"
+      ],
+      "properties": {
+        "medical_required": {
+          "type": "boolean"
+        },
+        "publication_allowed": {
+          "type": "boolean"
+        },
+        "last_medical_review": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "additionalProperties": false
+}

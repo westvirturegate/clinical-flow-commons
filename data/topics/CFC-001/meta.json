@@ -1,0 +1,17 @@
+{
+  "id": "CFC-001",
+  "title": "術後患者の基本回診",
+  "domain": "病棟実務",
+  "priority": 1,
+  "status": "complete_editorial_draft",
+  "clinical_question": "術後患者を回診するとき、何をどの順番で確認し、どの所見を危険と考え、何を共有・記録するか。",
+  "owner_fit": "high",
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

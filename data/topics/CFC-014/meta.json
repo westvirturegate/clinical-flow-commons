@@ -1,0 +1,17 @@
+{
+  "id": "CFC-014",
+  "title": "大腿骨近位部骨折",
+  "domain": "救急・整形外科実務",
+  "priority": 14,
+  "status": "registered",
+  "clinical_question": "大腿骨近位部骨折患者の初期評価、疼痛、全身合併症、手術準備をどう進めるか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

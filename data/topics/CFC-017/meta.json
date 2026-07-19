@@ -1,0 +1,17 @@
+{
+  "id": "CFC-017",
+  "title": "急遽退院時の安全な引継ぎ",
+  "domain": "病棟実務",
+  "priority": 17,
+  "status": "registered",
+  "clinical_question": "予定外の早期退院時に、未完了医療、処置、薬剤、受診先、責任範囲をどう引き継ぐか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

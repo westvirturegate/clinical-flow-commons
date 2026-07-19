@@ -1,0 +1,17 @@
+{
+  "id": "CFC-011",
+  "title": "痛風関節炎",
+  "domain": "救急・整形外科実務",
+  "priority": 11,
+  "status": "registered",
+  "clinical_question": "痛風関節炎の急性期対応と長期尿酸管理をどう分けて考えるか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}

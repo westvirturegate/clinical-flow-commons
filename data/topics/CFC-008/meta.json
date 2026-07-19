@@ -1,0 +1,17 @@
+{
+  "id": "CFC-008",
+  "title": "不眠時指示の考え方",
+  "domain": "病棟実務",
+  "priority": 8,
+  "status": "registered",
+  "clinical_question": "不眠を訴える入院患者で、原因評価、安全性、非薬物介入、薬剤選択をどう考えるか。",
+  "owner_fit": null,
+  "review": {
+    "medical_required": true,
+    "publication_allowed": false,
+    "last_medical_review": null,
+    "reviewer": null
+  },
+  "tags": [],
+  "updated_at": "2026-07-19"
+}
